@@ -1,0 +1,8 @@
+{
+  "name": "AMB Cleaning Services",
+  "description": "A high-end professional cleaning service landing page for the UAE market, featuring service listings, trust indicators, and an AI-powered booking assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
